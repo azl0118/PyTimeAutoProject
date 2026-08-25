@@ -6,6 +6,22 @@ The project focuses on several aspects of driving safety, including acceleration
 
 This project was developed as a team software project at Auburn University.
 
+## Photos
+<img width="577" height="599" alt="image" src="https://github.com/user-attachments/assets/f4fed347-62c0-4175-b69c-dd7e6fdc46da" />
+<img width="1273" height="666" alt="image" src="https://github.com/user-attachments/assets/dceb7cb3-a6ae-4413-81b5-683a73939d79" />
+<img width="1188" height="498" alt="image" src="https://github.com/user-attachments/assets/c1451edf-ff79-4637-a0c6-1d1e3fed78b1" />
+<img width="770" height="581" alt="image" src="https://github.com/user-attachments/assets/10086143-6da9-4cab-822b-f24c8b390d1c" />
+<img width="1294" height="718" alt="image" src="https://github.com/user-attachments/assets/8b77cd48-ba3f-485e-8c7b-1814b3db3c09" />
+<img width="1389" height="790" alt="image" src="https://github.com/user-attachments/assets/9a950ef5-0b24-4afc-8ed7-fc6c1a4ec59a" />
+<img width="1294" height="638" alt="image" src="https://github.com/user-attachments/assets/3ab22c5b-85ac-4976-bf0a-41830c0f5e8f" />
+<img width="1277" height="481" alt="image" src="https://github.com/user-attachments/assets/cf8c3129-f892-4a07-9395-8ba055238c2a" />
+<img width="1291" height="596" alt="image" src="https://github.com/user-attachments/assets/e14a823f-a02d-47f3-8ab1-3c9fc0de0c9a" />
+<img width="1375" height="704" alt="image" src="https://github.com/user-attachments/assets/37967c52-36eb-478e-94b8-2ed81095b4b0" />
+<img width="569" height="646" alt="image" src="https://github.com/user-attachments/assets/82f0d69f-32a2-485b-886d-0fd2aca4d6c0" />
+<img width="1372" height="739" alt="image" src="https://github.com/user-attachments/assets/5043dcec-8269-4a3e-92eb-31e83f9873bb" />
+
+
+
 ## Features
 
 * Graphical user interface for displaying driver safety information
